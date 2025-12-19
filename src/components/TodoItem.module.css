@@ -1,0 +1,17 @@
+.AgButton {
+  background-color: red;
+  color: white;
+}
+.KgRow {
+  margin: 10px 0px;
+  padding: 10px 0px;
+  border-radius: 5px;
+}
+.Container{
+  text-align: center;
+  width:50%;
+  padding: 20px;
+  border-radius: 10px;
+  margin: -40px 0 -70px 0;
+}
+
